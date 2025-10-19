@@ -1,0 +1,56 @@
+# Large files that exceed GitHub's 100MB limit
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Large model files
+*.pb
+*.h5
+*.pkl
+*.joblib
+
+# Large image directories (keep only essential ones)
+images/
+crops/
+output_minimal/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoints and weights (keep only essential ones)
+*.pt
+*.pth
+*.ckpt
